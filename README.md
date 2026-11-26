@@ -4,7 +4,7 @@
 
 # Disable Sickening Effects
 
-Version 0.0.0  
+Version 1.0.0  
 For Game Version 1.3.0  
 Developed by Dragon  
 Requires:  BepInEx-BepInExPack-5.4.2304, NihilityShift-VoidManager-1.2.11
@@ -14,26 +14,21 @@ Requires:  BepInEx-BepInExPack-5.4.2304, NihilityShift-VoidManager-1.2.11
 
 ### 💡 Function(s)
 
-- Disables Malfunction Surge Effects
+- Disables the following FX:
+  - Malfunction Surge
+  - Low Oxygen Blur
+  - Black Hole Screen Warp
+- Provides Controls to re-enable effects.
 
 ### 🎮 Client Usage
 
-- 
+- Install
+- Enable/disable via F5 menu > Mod Settings > Disable Sickening Effects
 
 ### 👥 Multiplayer Functionality
 
-# Note to mod developer: Remove all but those which match, and describe any custom functionality.
 - ✅ Client
   - Only the client needs this mod.
-- ✅ Host
-  - Only the host needs this mod.
-- ✅ Session
-  - Requires the room to be marked as Mod_Session for functionality.
-  - Requires the room to be marked as Mod_Session for joining.
-  - Marks the room as Mod_Session when starting session as host.
-  - Marks the room as Mod_Session when hosting.
-- ✅ All
-  - All players must have this mod installed.
 
 ---------------------
 
